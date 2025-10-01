@@ -1,0 +1,28 @@
+can_take CSCI_150
+can_take MATH_130
+can_take MATH_240
+
+can_take CSCI_151 <- taken CSCI_150
+can_take CSCI_235 <- taken CSCI_150
+can_take CSCI_270 <- taken CSCI_150
+can_take CSCI_285 <- taken CSCI_150; taken MATH_130
+can_take CSCI_320 <- taken CSCI_151
+can_take CSCI_322 <- taken CSCI_151
+can_take CSCI_335 <- taken CSCI_151
+can_take CSCI_340 <- taken CSCI_151
+can_take CSCI_352 <- taken CSCI_151
+can_take CSCI_360 <- taken CSCI_151
+can_take CSCI_365 <- taken CSCI_150; taken MATH_240
+can_take CSCI_370 <- taken CSCI_151
+can_take CSCI_380 <- taken MATH_240
+can_take CSCI_382 <- taken CSCI_151; taken MATH_240
+can_take CSCI_410 <- taken CSCI_151
+
+took_math <- taken CSCI_285
+took_math <- taken CSCI_365
+took_math <- taken CSCI_380
+took_end_user <- taken CSCI_340
+took_end_user <- taken CSCI_352
+took_end_user <- taken CSCI_370
+took_complex <- taken CSCI_335
+took_complex <- taken CSCI_360

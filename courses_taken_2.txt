@@ -1,0 +1,5 @@
+taken CSCI_150
+taken CSCI_151
+taken CSCI_380
+taken CSCI_335
+taken CSCI_370

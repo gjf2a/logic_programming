@@ -1,0 +1,3 @@
+allies spider-man iron-man
+allies daredevil spider-man
+enemies kingpin daredevil

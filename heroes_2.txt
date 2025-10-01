@@ -1,0 +1,3 @@
+allies daredevil stick
+enemies daredevil stick
+enemies kingpin daredevil
